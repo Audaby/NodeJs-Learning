@@ -1,0 +1,4 @@
+Create an npm project and install express.js (nodemon if you want)
+Create an express.js app whcih funnels the requests through 2 middleware functions that log something to the console and return one thing response
+handle requests '/' and '/users' such as each request has only one handler and middleware that does something with it.
+
