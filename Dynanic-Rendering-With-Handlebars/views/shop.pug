@@ -1,0 +1,15 @@
+extends layouts/main-layout.pug
+
+block title
+    title #{docTitle}
+
+block content
+    main
+        if prods.length>0
+            each product in prods
+                product
+                    p.product-title #{product.name}
+                    p.product-description Description for Apple
+                    p.product-price $10
+        else
+            h2 No products
