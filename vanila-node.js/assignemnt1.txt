@@ -1,0 +1,4 @@
+create a server run on 5000
+create two routes: "/" return greetings "/users" return list of users: user1.....
+add a form with "username" <input> to the "/" and submit a post request to "/create-user" upon click
+add the "create-user" route and parse the incoming data to and simply log to the console 
