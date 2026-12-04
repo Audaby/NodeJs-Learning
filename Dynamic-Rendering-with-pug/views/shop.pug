@@ -1,25 +1,15 @@
-doctype html
-html(lang="en")
-    head
-        meta(charset="UTF-8")
-        meta(name="viewport", content="width=device-width, initial-scale=1.0")
-        title #{docTitle}
-        link(rel="stylesheet", href="/css/main.css")
-    body
-        header
-            nav.navbar
-                ul
-                    li
-                        a(href="/") Shop
-                    li
-                        a(href='/admin/add-product') Add Product
+extends layouts/main-layout.pug
 
-        main
-            if prods.length>0
-                each product in prods
-                    product
-                        p.product-title #{product.name}
-                        p.product-description Description for Apple
-                        p.product-price $10
-            else
-                h2 No products
+block title
+    title #{docTitle}
+
+block content
+    main
+        if prods.length>0
+            each product in prods
+                product
+                    p.product-title #{product.name}
+                    p.product-description Description for Apple
+                    p.product-price $10
+        else
+            h2 No products

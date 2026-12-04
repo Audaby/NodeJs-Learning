@@ -1,22 +1,13 @@
-doctype html
-html(lang="en")
-    head
-        meta(charset="UTF-8")
-        meta(name="viewport", content="width=, initial-scale=1.0")
-        title #{docTitle}
-        link(rel="stylesheet", href="/css/main.css")
-    body 
-        header
-            nav.navbar
-                ul
-                    li
-                        a(href="/") Shop
-                    li
-                        a(href='/admin/add-product') Add Product
-        main
-            h Add new product
-            form(action="/admin/add-product", method="POST")
-                div.form-control
-                    label(for="title") Title
-                    input(type="text", name="title", required)#title
-                button(type="submit") Add Product
+extends layouts/main-layout.pug
+
+block title
+    title #{docTitle}
+
+block content
+    main
+        h Add new product
+        form(action="/admin/add-product", method="POST")
+            div.form-control
+                label(for="title") Title
+                input(type="text", name="title", required)#title
+            button(type="submit") Add Product
