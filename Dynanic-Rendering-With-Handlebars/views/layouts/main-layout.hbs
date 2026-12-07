@@ -3,10 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-    <link rel="stylesheet" href="/css/main.css">
-</head>
+    <title>{{pageTitle}}</title>
+    <link rel="stylesheet" href="css/main.css">
 
+    {{#if productCSS}}
+    <link rel="stylesheet" href="/css/product.css">
+    {{/if}}
+    {{#if shopCSS}}
+    <link rel="stylesheet" href="/css/shop.css">
+    {{/if}}
+</head>
 <body>
     <header>
         <nav class="navbar">
@@ -16,12 +22,6 @@
             </ul>
         </nav>
     </header>
-
-        <div class="product">
-            <p class="product-title">Apple</p>
-            <p class="product-description">Description for Apple</p>
-            <p class="product-price">$10</p>
-        </div>
-    </main>
+    {{{body}}}
 </body>
 </html>
