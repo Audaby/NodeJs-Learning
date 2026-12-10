@@ -7,12 +7,12 @@ const Router = express.Router();
 
 const products = [];
 
-Router.get('/add-product', (req,res, next)=>{
-    res.render('add-product', {productCSS:true, pageTitle:"Add Product"});
+Router.get('/add-product', (req, res, next) => {
+    res.render('add-product', { productCSS: true, pageTitle: "Add Product" });
 });
 
-Router.post('/add-product',(req,res,next)=>{
-    products.push({'name': req.body.name});
+Router.post('/add-product', (req, res, next) => {
+    products.push({ 'name': req.body.name });
     res.redirect('/');
 })
 
