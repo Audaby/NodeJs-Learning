@@ -4,10 +4,13 @@ const express = require('express');
 
 const Router = express.Router();
 
-const productController = require('../controllers/product');
+const adminController = require('../controllers/admin');
 
-Router.get('/add-product', productController.getAddProduct);
+Router.get('/add-product', adminController.getAddProduct);
 
-Router.post('/add-product', productController.postAddProduct);
+Router.post('/add-product', adminController.postAddProduct);
+
+Router.get('/products', adminController.getProducts);
+//Router.get('/edit-product', adminController.getEditProduct);
 
 module.exports = Router;
