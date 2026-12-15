@@ -17,12 +17,12 @@ const userData= require('./routes/add-user');
 app.use('/user', userData.routes);
 app.use(homeRoutes);
 
-app.get((req, res,next) => {
-    res.render('notfound');
+app.use((req, res) => {
+    res.status(404).render('notfound', { title: 'Page Not Found' });
 });
 
 
 
 
 
-app.listen(3000);
+app.listen(8000);
